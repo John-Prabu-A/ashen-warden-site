@@ -35,7 +35,11 @@
     h2 { color: var(--cyan); margin-top: 28px; font-size: 1.2rem; }
     .tag { display: inline-block; background: rgba(242,190,84,0.14); border: 1px solid rgba(242,190,84,0.45); color: var(--gold); border-radius: 999px; padding: 4px 12px; font-size: 0.85rem; margin-bottom: 14px; }
     a { color: var(--gold); }
-    .btn { display: inline-block; margin-top: 8px; margin-right: 12px; padding: 10px 18px; border-radius: 10px; background: #1e2742; border: 1px solid var(--gold); color: var(--gold); text-decoration: none; font-weight: 600; }
+    .btn { display: inline-block; margin-top: 8px; margin-right: 12px; padding: 10px 18px; border-radius: 10px; background: #1e2742; border: 1px solid var(--gold); color: var(--gold); text-decoration: none; font-weight: 600; transition: transform 0.12s ease, filter 0.12s ease; }
+    .btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .btn-primary { background: linear-gradient(135deg, #e06a22 0%, #f2be54 100%); border: 1px solid #ffd88a; color: #0b0e18; font-weight: 700; padding: 12px 22px; box-shadow: 0 8px 22px rgba(224, 106, 34, 0.32); }
+    .btn-muted { background: rgba(30, 39, 66, 0.55); border: 1px solid var(--border); color: var(--muted); cursor: default; }
+    .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 20px 0 12px; }
     footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
   </style>
 </head>
@@ -48,6 +52,11 @@
       Ashen Warden across 12 handcrafted campaign stages, 5 playable heroes, 5 forged weapons, and intense multi-phase
       boss battles — 100% playable offline with zero forced ads.
     </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://apps.apple.com/us/app/ashen-warden-the-last-forge/id6839762608" target="_blank" rel="noopener">Download on the App Store (iOS)</a>
+      <span class="btn btn-muted">Google Play (Android) — Coming Soon</span>
+    </div>
 
     <h2>Support &amp; Contact</h2>
     <p>
